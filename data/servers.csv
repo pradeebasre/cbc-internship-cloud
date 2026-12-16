@@ -1,0 +1,13 @@
+name,env,cpu_pct,mem_pct,disk_pct,uptime_days
+web-01,prod,88,84,49,105
+web-02,prod,69,93,51,17
+web-03,prod,91,43,44,102
+web-04,prod,16,29,43,21
+web-05,prod,60,95,58,46
+web-06,prod,59,49,35,68
+web-07,staging,40,38,44,39
+web-08,staging,33,56,75,61
+web-09,staging,33,78,56,85
+web-10,dev,85,80,80,22
+web-11,dev,42,36,91,76
+web-12,dev,83,78,34,33

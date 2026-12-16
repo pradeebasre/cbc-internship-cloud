@@ -1,0 +1,21 @@
+{
+ "servers": {
+  "web-1": {
+   "size": "small",
+   "region": "mumbai"
+  },
+  "api-1": {
+   "size": "small",
+   "region": "mumbai"
+  },
+  "old-test": {
+   "size": "large",
+   "region": "mumbai"
+  }
+ },
+ "buckets": {
+  "notes-files": {
+   "public": true
+  }
+ }
+}

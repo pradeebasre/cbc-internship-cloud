@@ -1,0 +1,8 @@
+# what we WANT (infrastructure as code)
+servers:
+  web-1: {size: small, region: mumbai}
+  web-2: {size: small, region: mumbai}
+  api-1: {size: medium, region: mumbai}
+buckets:
+  notes-files: {public: false}
+  site-assets: {public: true}

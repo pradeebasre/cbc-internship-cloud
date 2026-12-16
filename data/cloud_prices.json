@@ -1,0 +1,24 @@
+{
+ "note": "Practice prices for learning only, in rupees. Not the price list of any real cloud.",
+ "vm": {
+  "small": {
+   "vcpu": 1,
+   "ram_gb": 2,
+   "per_hour": 1.5
+  },
+  "medium": {
+   "vcpu": 2,
+   "ram_gb": 4,
+   "per_hour": 3.0
+  },
+  "large": {
+   "vcpu": 4,
+   "ram_gb": 16,
+   "per_hour": 9.0
+  }
+ },
+ "storage_per_gb_month": 2.0,
+ "egress_per_gb": 7.0,
+ "db_small_per_month": 1200,
+ "hours_per_month": 730
+}
