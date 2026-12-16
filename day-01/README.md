@@ -1,11 +1,12 @@
 # Day 1: Linux and the shell
 
-What I built: ...
+What I built: A Linux shell script named inventory.sh to analyze server logs and inventory data.
 
-What it printed: ...
+What it printed: Total log lines, 5xx errors, top 3 visitor IPs, server count, production server count, and the server with the fullest disk.
 
-What I learned: ...
+What I learned: Basic Linux commands like wc, grep, cut, sort, uniq, head, and tail, and how to combine commands using pipes.
 
+![output](output_day1.png)
 ![output](output_day1.png)
 
 > How: open Day 1 in your ByteClass classroom and do its 5 steps, all in the browser. Fill the 3 lines above. Upload your screenshot as output_day1.png (that exact name) so the picture line shows it.
