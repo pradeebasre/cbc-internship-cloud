@@ -1,10 +1,10 @@
 # Day 3: How the web talks: HTTP
 
-What I built: ...
+**What I built:** A Python program to analyse HTTP access logs.
 
-What it printed: ...
+**What it printed:** [We will fill this using your actual program output.]
 
-What I learned: ...
+**What I learned:** How HTTP status codes work, how to identify 404 and 503 errors, and how to analyse server logs.
 
 ![output](output_day3.png)
 
