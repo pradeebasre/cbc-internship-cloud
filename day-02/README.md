@@ -1,10 +1,10 @@
 # Day 2: Git like a team
 
-What I built: ...
+**What I built:** A Git workflow using a main branch and a feature branch.
 
-What it printed: ...
+**What it printed:** Branches: feature/health and main. It also showed the commit count and last commit message.
 
-What I learned: ...
+**What I learned:** How to create branches, make commits, merge branches and delete a feature branch.
 
 ![output](output_day2.png)
 
