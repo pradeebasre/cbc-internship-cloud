@@ -1,10 +1,10 @@
 # Day 8: CI with GitHub Actions
 
-What I built: ...
+What I built: A CI workflow using GitHub Actions to automatically run Python tests.
 
-What it printed: ...
+What it printed: Test execution results showing whether all three tests passed successfully.
 
-What I learned: ...
+What I learned: I learned how Continuous Integration (CI) works, how GitHub Actions automates testing, and why testing every code change is important.
 
 ![output](output_day8.png)
 
