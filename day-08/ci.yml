@@ -1,0 +1,14 @@
+# day-08/ci.yml  - copy to .github/workflows/ci.yml in your repo
+name: ci
+on:
+  push: {branches: [main]}
+  pull_request: {}
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install flask
+      - run: python -m unittest discover -s day-08 -p "test_*.py" -v
