@@ -1,0 +1,19 @@
+# day-07/compose.yaml  - run: docker compose -f day-07/compose.yaml up
+services:
+  web:
+    build: {context: .., dockerfile: day-06/Dockerfile}
+    ports: ["8000:8000"]
+    environment: {APP_VERSION: "1.0", DB_HOST: db}
+    depends_on:
+      db: {condition: service_healthy}
+    restart: unless-stopped
+  db:
+    image: postgres:16-alpine
+    environment: {POSTGRES_PASSWORD_FILE: /run/secrets/db_pass}
+    volumes: ["dbdata:/var/lib/postgresql/data"]
+    healthcheck: {test: ["CMD", "pg_isready"], interval: 10s, retries: 5}
+    secrets: [db_pass]
+volumes:
+  dbdata: {}
+secrets:
+  db_pass: {file: ./db_pass.txt}
