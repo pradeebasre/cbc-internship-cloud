@@ -1,10 +1,10 @@
 # Day 7: Docker Compose: app + database
 
-What I built: ...
+What I built: A Docker Compose configuration to run a Python web application and a PostgreSQL database together.
 
-What it printed: ...
+What it printed: Validation results showing whether the Compose file passed all five review checks.
 
-What I learned: ...
+What I learned: I learned how Docker Compose manages multiple containers, how health checks control service startup, and how volumes and secrets help protect data and passwords.
 
 ![output](output_day7.png)
 
