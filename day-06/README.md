@@ -1,10 +1,10 @@
 # Day 6: Docker: your app in a box
 
-What I built: ...
+What I built: A Dockerfile to package a Python application into a container.
 
-What it printed: ...
+What it printed: Dockerfile validation results showing whether the six review rules were passed.
 
-What I learned: ...
+What I learned: I learned the basics of Docker images and containers, and how Docker helps run applications in a consistent environment.
 
 ![output](output_day6.png)
 
