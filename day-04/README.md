@@ -1,11 +1,10 @@
 # Day 4: Cloud basics and cost
 
-What I built: ...
+What I built: A Python program to calculate cloud infrastructure costs.
 
-What it printed: ...
+What it printed: The estimated monthly cloud bill for servers, storage, network data transfer, and a database.
 
-What I learned: ...
-
+What I learned: I learned about cloud computing components, pricing, and how stopping unused servers can reduce costs.
 ![output](output_day4.png)
 
 > How: open Day 4 in your ByteClass classroom and do its 5 steps, all in the browser. Fill the 3 lines above. Upload your screenshot as output_day4.png (that exact name) so the picture line shows it.
