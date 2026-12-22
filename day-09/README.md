@@ -1,10 +1,10 @@
 # Day 9: Infrastructure as code
 
-What I built: ...
+What I built: A Python program to compare desired and current cloud infrastructure configurations.
 
-What it printed: ...
+What it printed: An infrastructure plan showing the resources to create, update, or destroy, along with potential risks.
 
-What I learned: ...
+What I learned: I learned the basics of Infrastructure as Code (IaC), how Terraform manages cloud resources, and why planning changes before applying them is important.
 
 ![output](output_day9.png)
 
