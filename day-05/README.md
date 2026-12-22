@@ -1,10 +1,11 @@
 # Day 5: Python for ops
 
-What I built: ...
+What I built: A Python-based server health monitoring tool to check CPU, memory, and disk usage.
 
-What it printed: ...
+What it printed: Server health details, alerts for servers exceeding usage limits, and production servers that need attention first.
 
-What I learned: ...
+What I learned: I learned how to automate server monitoring using Python, read CSV files, check resource limits, and generate reports.
+
 
 ![output](output_day5.png)
 
