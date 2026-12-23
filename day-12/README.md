@@ -1,10 +1,11 @@
 # Day 12: Project: build and test the API
 
-What I built: ...
 
-What it printed: ...
+What I built: Built a Notes API using Flask and SQLite with health, list, and add endpoints.
 
-What I learned: ...
+What it printed: All 4 API tests passed successfully, including the empty-note validation test.
+
+What I learned: Learned how to build and test API endpoints, use SQLite, and handle invalid inputs without
 
 ![output](output_day12.png)
 
