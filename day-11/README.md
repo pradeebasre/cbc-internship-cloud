@@ -1,11 +1,10 @@
 # Day 11: Project: plan the Notes API
 
-What I built: ...
+What I built Planned a Notes API by defining its goal, three endpoints, and development steps.
 
-What it printed: ...
+What it printed Generated a `PLAN.md` file containing the project plan and completion criteria.
 
-What I learned: ...
-
+What I learned Learned how to plan a project, define API endpoints, and set clear completion goals.
 ![output](output_day11.png)
 
 > How: open Day 11 in your ByteClass classroom and do its 5 steps, all in the browser. Fill the 3 lines above. Upload your screenshot as output_day11.png (that exact name) so the picture line shows it.
