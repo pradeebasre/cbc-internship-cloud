@@ -1,10 +1,11 @@
 # Day 10: Kubernetes basics
 
-What I built: ...
 
-What it printed: ...
+What I built: A Kubernetes Deployment YAML file with 3 replicas, resource requests, limits, and health probes.
 
-What I learned: ...
+What it printed: The Kubernetes configuration details and the estimated pods needed to handle 900 requests per second.
+
+What I learned: I learned about Pods, Deployments, Services, resource management, and health probes in Kubernetes.
 
 ![output](output_day10.png)
 
