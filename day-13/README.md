@@ -1,10 +1,11 @@
 # Day 13: Project: Docker + pipeline
 
-What I built: ...
 
-What it printed: ...
+What I built: Created a Dockerfile and CI/CD pipeline for the Notes API with separate test and build jobs.
 
-What I learned: ...
+What it printed: All pipeline stages executed successfully, with tests running before the Docker build.
+
+What I learned: Learned how Docker containers work and how CI/CD pipelines automate testing and
 
 ![output](output_day13.png)
 
