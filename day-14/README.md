@@ -1,10 +1,10 @@
 # Day 14: Project: monitoring and SLO
 
-What I built: ...
+What I built: A monitoring and SLO analysis tool using Python to calculate error rate, latency, error budget, and worst-performing path.
 
-What it printed: ...
+What it printed: Error rate, median latency, p95 latency, SLO error budget used, worst path, and an alert rule.
 
-What I learned: ...
+What I learned: I learned how to monitor application performance, understand SLOs and error budgets, and identify issues that affect users.
 
 ![output](output_day14.png)
 
