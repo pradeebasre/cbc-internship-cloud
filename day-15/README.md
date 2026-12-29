@@ -1,10 +1,10 @@
 # Day 15: Project: release and demo
 
-What I built: ...
+What I built: Created a release check script to verify project readiness and prepare the v1.0 release.
 
-What it printed: ...
+What it printed: Displayed the release check results and the Git commands required to create the v1.0 tag.
 
-What I learned: ...
+What I learned: Learned how to perform release checks, prepare a deployment runbook, roll back changes, and publish a project release using GitHub.
 
 ![output](output_day15.png)
 
