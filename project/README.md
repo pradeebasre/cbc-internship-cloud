@@ -1,5 +1,5 @@
 # Final project: Ship the Notes API
-
+ 
 Build a small Notes API, test it, put it in a container, ship it through a CI pipeline, measure it against an SLO and hand over a runbook.
 
 ## Rubric
