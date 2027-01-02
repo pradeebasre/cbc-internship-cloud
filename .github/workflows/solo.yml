@@ -1,0 +1,37 @@
+# Build it yourself: runs your 6 solo checks on every push. Do not change this file: the Check button compares it.
+name: solo
+on:
+  push:
+  workflow_dispatch:
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check 1
+        if: always()
+        working-directory: solo
+        run: python -m unittest -v test_solo.Solo.test_1
+      - name: Check 2
+        if: always()
+        working-directory: solo
+        run: python -m unittest -v test_solo.Solo.test_2
+      - name: Check 3
+        if: always()
+        working-directory: solo
+        run: python -m unittest -v test_solo.Solo.test_3
+      - name: Check 4
+        if: always()
+        working-directory: solo
+        run: python -m unittest -v test_solo.Solo.test_4
+      - name: Check 5
+        if: always()
+        working-directory: solo
+        run: python -m unittest -v test_solo.Solo.test_5
+      - name: Check 6
+        if: always()
+        working-directory: solo
+        run: python -m unittest -v test_solo.Solo.test_6
